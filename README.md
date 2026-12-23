@@ -38,7 +38,7 @@ sequenceDiagram
 | **Data Lake Storage** | Standard_LRS, HNS | Хранение Parquet файлов |
 | **Container Registry** | Basic | Docker-образы MQTT Filter |
 | **Container Apps** | Consumption | Хостинг MQTT Filter |
-| **Azure Function** | Consumption (Y1) | Обработка Event Hub → Parquet/Table/SignalR |
+| **Azure Function** | .NET 11 isolated, Consumption (Y1) | Обработка Event Hub → Parquet/Table/SignalR |
 | **SignalR** | Free | Realtime push позиций на карту |
 | **Static Website** | Storage $web | Web Map (Leaflet.js) |
 | **Synapse** | Serverless SQL | Аналитические запросы к Parquet |

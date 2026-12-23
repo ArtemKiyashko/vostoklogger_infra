@@ -379,7 +379,7 @@ resource loggerFuncApp 'Microsoft.Web/sites@2023-01-01' = {
           value: signalR.listKeys().primaryConnectionString
         }
       ]
-      netFrameworkVersion: 'v8.0'
+      netFrameworkVersion: 'v11.0'
       cors: {
         allowedOrigins: [
           'https://${webmapStaticWebsiteOrigin}'
