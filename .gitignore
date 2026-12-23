@@ -3,3 +3,4 @@
 .vscode/
 *.log
 main.json
+export/
