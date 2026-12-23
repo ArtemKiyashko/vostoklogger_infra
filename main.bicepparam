@@ -9,5 +9,5 @@ param meshtasticPsk = 'AQ=='
 param eventHubName = 'messages'
 param flushMaxBufferSize = 5000
 param flushIntervalSeconds = 1800
-param filterWebReportIds = '3511387040,1821533326'
+param filterWebReportIds = '3511387040,1821533326,1770339052'
 param mapBufferMinutes = 120
